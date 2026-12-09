@@ -4,6 +4,10 @@ HealthLog is an Android app for recording everyday health measurements (blood pr
 blood sugar, weight and height) and looking back at them in a history and in charts.
 The app is available in Greek and English.
 
+> **Note:** HealthLog is a personal health logging tool for informational purposes only. It is not a
+> certified medical device and does not provide medical advice, diagnosis, or treatment. Always
+> consult a qualified healthcare professional for medical decisions.
+
 ## Features
 
 - **Five measurement types:** blood pressure (systolic, diastolic and pulse), pulse, blood sugar,
